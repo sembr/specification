@@ -241,6 +241,9 @@ The following community tools insert or check semantic line breaks:
   a Markdown, Quarto, and R Markdown formatter with a `semantic` wrap mode
 - [badness][badness] by jolars,
   a LaTeX formatter with a `semantic` wrap mode
+- [snapper][snapper] by TurtleTech-ehf,
+  a formatter for Org, LaTeX, Markdown, reStructuredText, and plain text,
+  with an [Android app][snapper-android]
 - [semantic-linefeeds][semantic-linefeeds] by arloliu,
   a post-edit hook that checks what AI coding agents write
 - [sentence_lines.lua][casile-filter] from CaSILE,
@@ -315,5 +318,7 @@ If you’d like to leave feedback, please
 [semantic-linefeeds]: https://github.com/arloliu/semantic-linefeeds
 [sembr-skills]: https://github.com/sembr/skills
 [semver]: http://semver.org
+[snapper]: https://github.com/TurtleTech-ehf/snapper
+[snapper-android]: https://play.google.com/store/apps/details?id=us.turtletech.snapper
 [typst]: https://typst.app/docs/reference/syntax/
 [udhr]: http://www.un.org/en/universal-declaration-human-rights/
